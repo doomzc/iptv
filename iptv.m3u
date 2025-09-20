@@ -1,0 +1,628 @@
+#EXTM3U url-tvg="http://epg.51zmt.top:8000/e.xml"
+
+#EXTINF:-1 tvg-id="CCTV1" tvg-logo="https://live.fanmingming.com/tv/CCTV1.png" group-title="央视频道",CCTV1综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225490/index.m3u8
+#EXTINF:-1 tvg-id="CCTV2" tvg-logo="https://live.fanmingming.com/tv/CCTV2.png" group-title="央视频道",CCTV2财经HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225612/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" tvg-logo="https://live.fanmingming.com/tv/CCTV3.png" group-title="央视频道",CCTV3综艺HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225611/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4" tvg-logo="https://live.fanmingming.com/tv/CCTV4.png" group-title="央视频道",CCTV4中文国际HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225610/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5" tvg-logo="https://live.fanmingming.com/tv/CCTV5.png" group-title="央视频道",CCTV5体育HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225489/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5P" tvg-logo="https://live.fanmingming.com/tv/CCTV5P.png" group-title="央视频道",CCTV5+赛事HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225494/index.m3u8
+#EXTINF:-1 tvg-id="CCTV6" tvg-logo="https://live.fanmingming.com/tv/CCTV6.png" group-title="央视频道",CCTV6电影HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225609/index.m3u8
+#EXTINF:-1 tvg-id="CCTV7" tvg-logo="https://live.fanmingming.com/tv/CCTV7.png" group-title="央视频道",CCTV7国防军事HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226002/index.m3u8
+#EXTINF:-1 tvg-id="CCTV8" tvg-logo="https://live.fanmingming.com/tv/CCTV8.png" group-title="央视频道",CCTV8电视剧HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225492/index.m3u8
+#EXTINF:-1 tvg-id="CCTV9" tvg-logo="https://live.fanmingming.com/tv/CCTV9.png" group-title="央视频道",CCTV9纪录HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225607/index.m3u8
+#EXTINF:-1 tvg-id="CCTV10" tvg-logo="https://live.fanmingming.com/tv/CCTV10.png" group-title="央视频道",CCTV10科教HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225606/index.m3u8
+#EXTINF:-1 tvg-id="CCTV11" tvg-logo="https://live.fanmingming.com/tv/CCTV11.png" group-title="央视频道",CCTV11戏曲HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225853/index.m3u8
+#EXTINF:-1 tvg-id="CCTV12" tvg-logo="https://live.fanmingming.com/tv/CCTV12.png" group-title="央视频道",CCTV12社会与法HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225605/index.m3u8
+#EXTINF:-1 tvg-id="CCTV13" tvg-logo="https://live.fanmingming.com/tv/CCTV13.png" group-title="央视频道",CCTV13新闻HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226062/index.m3u8
+#EXTINF:-1 tvg-id="CCTV14" tvg-logo="https://live.fanmingming.com/tv/CCTV14.png" group-title="央视频道",CCTV14少儿HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225604/index.m3u8
+#EXTINF:-1 tvg-id="CCTV15" tvg-logo="https://live.fanmingming.com/tv/CCTV15.png" group-title="央视频道",CCTV15音乐HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225854/index.m3u8
+#EXTINF:-1 tvg-id="CCTV16" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="央视频道",CCTV16奥林匹克HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226095/index.m3u8
+#EXTINF:-1 tvg-id="CCTV17" tvg-logo="https://live.fanmingming.com/tv/CCTV17.png" group-title="央视频道",CCTV17农业农村HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225608/index.m3u8
+#EXTINF:-1 tvg-id="CCTV16-4K" tvg-logo="https://live.fanmingming.com/tv/CCTV16.png" group-title="央视频道",CCTV16奥林匹克4K
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226309/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV卫生健康HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225586/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV央视台球HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226083/index.m3u8
+#EXTINF:-1 tvg-id="CCTV1" group-title="央视频道",CCTV1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225596/index.m3u8
+#EXTINF:-1 tvg-id="CCTV1" group-title="央视频道",CCTV1
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225942/index.m3u8
+#EXTINF:-1 tvg-id="CCTV2" group-title="央视频道",CCTV2
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225487/index.m3u8
+#EXTINF:-1 tvg-id="CCTV3" group-title="央视频道",CCTV3 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225558/index.m3u8
+#EXTINF:-1 tvg-id="CCTV4" group-title="央视频道",CCTV4 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225493/index.m3u8
+#EXTINF:-1 tvg-id="CCTV5" group-title="央视频道",CCTV5 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225597/index.m3u8
+#EXTINF:-1 tvg-id="CCTV6" group-title="央视频道",CCTV6 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225495/index.m3u8
+#EXTINF:-1 tvg-id="CCTV7" group-title="央视频道",CCTV7 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225496/index.m3u8
+#EXTINF:-1 tvg-id="CCTV8" group-title="央视频道",CCTV8 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225602/index.m3u8
+#EXTINF:-1 tvg-id="CCTV9" group-title="央视频道",CCTV9 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225497/index.m3u8
+#EXTINF:-1 tvg-id="CCTV10" group-title="央视频道",CCTV10
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225499/index.m3u8
+#EXTINF:-1 tvg-id="CCTV11" group-title="央视频道",CCTV11 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225501/index.m3u8
+#EXTINF:-1 tvg-id="CCTV11" group-title="央视频道",CCTV11 320
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225702/index.m3u8
+#EXTINF:-1 tvg-id="CCTV12" group-title="央视频道",CCTV12 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225508/index.m3u8
+#EXTINF:-1 tvg-id="CCTV13" group-title="央视频道",CCTV13
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225510/index.m3u8
+#EXTINF:-1 tvg-id="CCTV13" group-title="央视频道",CCTV13 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225703/index.m3u8
+#EXTINF:-1 tvg-id="CCTV13" group-title="央视频道",CCTV13 320
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225704/index.m3u8
+#EXTINF:-1 tvg-id="CCTV14" group-title="央视频道",CCTV14 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225513/index.m3u8
+#EXTINF:-1 tvg-id="CCTV15" group-title="央视频道",CCTV15 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225515/index.m3u8
+#EXTINF:-1 tvg-id="CCTV15" group-title="央视频道",CCTV15 320
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225706/index.m3u8
+#EXTINF:-1 group-title="央视频道",CCTV中学生
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226027/index.m3u8
+#EXTINF:-1 group-title="央视频道",CGTN 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225519/index.m3u8
+#EXTINF:-1 group-title="央视频道",CGTN 320
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225708/index.m3u8
+
+#EXTINF:-1 tvg-id="BTV1" tvg-logo="https://live.fanmingming.com/tv/BTV1.png" group-title="卫视频道",北京卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225502/index.m3u8
+#EXTINF:-1 tvg-id="ZJTV" tvg-logo="https://live.fanmingming.com/tv/ZJTV.png" group-title="卫视频道",浙江卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225505/index.m3u8
+#EXTINF:-1 tvg-id="JSTV" tvg-logo="https://live.fanmingming.com/tv/JSTV.png" group-title="卫视频道",江苏卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225504/index.m3u8
+#EXTINF:-1 tvg-id="DFTV" tvg-logo="https://live.fanmingming.com/tv/DFTV.png" group-title="卫视频道",东方卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225503/index.m3u8
+#EXTINF:-1 tvg-id="HNTV" tvg-logo="https://live.fanmingming.com/tv/HNTV.png" group-title="卫视频道",湖南卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225506/index.m3u8
+#EXTINF:-1 tvg-id="AHTV" tvg-logo="https://live.fanmingming.com/tv/AHTV.png" group-title="卫视频道",安徽卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225590/index.m3u8
+#EXTINF:-1 tvg-id="GDTV" tvg-logo="https://live.fanmingming.com/tv/GDTV.png" group-title="卫视频道",广东卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225589/index.m3u8
+#EXTINF:-1 tvg-id="SZTV" tvg-logo="https://live.fanmingming.com/tv/SZTV.png" group-title="卫视频道",深圳卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225592/index.m3u8
+#EXTINF:-1 tvg-id="HBTV" tvg-logo="https://live.fanmingming.com/tv/HBTV.png" group-title="卫视频道",湖北卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226322/index.m3u8
+#EXTINF:-1 tvg-id="HETV" tvg-logo="https://live.fanmingming.com/tv/HETV.png" group-title="卫视频道",河南卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226064/index.m3u8
+#EXTINF:-1 tvg-id="SDTV" tvg-logo="https://live.fanmingming.com/tv/SDTV.png" group-title="卫视频道",山东卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226326/index.m3u8
+#EXTINF:-1 tvg-id="SCTV" tvg-logo="https://live.fanmingming.com/tv/SCTV.png" group-title="卫视频道",四川卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225600/index.m3u8
+#EXTINF:-1 tvg-id="TJTV" tvg-logo="https://live.fanmingming.com/tv/TJTV.png" group-title="卫视频道",天津卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225588/index.m3u8
+#EXTINF:-1 tvg-id="CQTV" tvg-logo="https://live.fanmingming.com/tv/CQTV.png" group-title="卫视频道",重庆卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225601/index.m3u8
+#EXTINF:-1 tvg-id="HLJTV" tvg-logo="https://live.fanmingming.com/tv/HLJTV.png" group-title="卫视频道",黑龙江卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225594/index.m3u8
+#EXTINF:-1 tvg-id="LNTV" tvg-logo="https://live.fanmingming.com/tv/LNTV.png" group-title="卫视频道",辽宁卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225593/index.m3u8
+#EXTINF:-1 tvg-id="JLTV" tvg-logo="https://live.fanmingming.com/tv/JLTV.png" group-title="卫视频道",吉林卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225598/index.m3u8
+#EXTINF:-1 tvg-id="HebTV" tvg-logo="https://live.fanmingming.com/tv/HebTV.png" group-title="卫视频道",河北卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226328/index.m3u8
+#EXTINF:-1 tvg-id="SXTV" tvg-logo="https://live.fanmingming.com/tv/SXTV.png" group-title="卫视频道",山西卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225507/index.m3u8
+#EXTINF:-1 tvg-id="GXTV" tvg-logo="https://live.fanmingming.com/tv/GXTV.png" group-title="卫视频道",广西卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225557/index.m3u8
+#EXTINF:-1 tvg-id="JXTV" tvg-logo="https://live.fanmingming.com/tv/JXTV.png" group-title="卫视频道",江西卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225599/index.m3u8
+#EXTINF:-1 tvg-id="YNTV" tvg-logo="https://live.fanmingming.com/tv/YNTV.png" group-title="卫视频道",云南卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226063/index.m3u8
+#EXTINF:-1 tvg-id="NMGTV" tvg-logo="https://live.fanmingming.com/tv/NMGTV.png" group-title="卫视频道",内蒙古卫视HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225511/index.m3u8
+#EXTINF:-1 tvg-id="NMGTV" tvg-logo="https://live.fanmingming.com/tv/NMGTV.png" group-title="卫视频道",内蒙古卫视HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226360/index.m3u8
+#EXTINF:-1 tvg-id="XJTV" tvg-logo="https://live.fanmingming.com/tv/XJTV.png" group-title="卫视频道",新疆卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225560/index.m3u8
+#EXTINF:-1 tvg-id="XZTV" tvg-logo="https://live.fanmingming.com/tv/XZTV.png" group-title="卫视频道",西藏卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225559/index.m3u8
+#EXTINF:-1 tvg-id="NXTV" tvg-logo="https://live.fanmingming.com/tv/NXTV.png" group-title="卫视频道",宁夏卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225522/index.m3u8
+#EXTINF:-1 tvg-id="GSTV" tvg-logo="https://live.fanmingming.com/tv/GSTV.png" group-title="卫视频道",甘肃卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225561/index.m3u8
+#EXTINF:-1 tvg-id="QHTV" tvg-logo="https://live.fanmingming.com/tv/QHTV.png" group-title="卫视频道",青海卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225528/index.m3u8
+#EXTINF:-1 tvg-id="BTTV" tvg-logo="https://live.fanmingming.com/tv/BTTV.png" group-title="卫视频道",兵团卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225518/index.m3u8
+#EXTINF:-1 tvg-id="AHTV" group-title="卫视频道",安徽卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225539/index.m3u8
+#EXTINF:-1 tvg-id="BTV1" group-title="卫视频道",北京卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225638/index.m3u8
+#EXTINF:-1 tvg-id="DFTV" group-title="卫视频道",东方卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225640/index.m3u8
+#EXTINF:-1 tvg-id="SETV" tvg-logo="https://live.fanmingming.com/tv/SETV.png" group-title="卫视频道",东南卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225549/index.m3u8
+#EXTINF:-1 group-title="卫视频道",凤凰中文 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226308/index.m3u8
+#EXTINF:-1 group-title="卫视频道",凤凰中文 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226317/index.m3u8
+#EXTINF:-1 group-title="卫视频道",凤凰资讯 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226320/index.m3u8
+#EXTINF:-1 tvg-id="GDTV" group-title="卫视频道",广东卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225547/index.m3u8
+#EXTINF:-1 tvg-id="GXTV" group-title="卫视频道",广西卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225719/index.m3u8
+#EXTINF:-1 tvg-id="HebTV" group-title="卫视频道",河北卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225556/index.m3u8
+#EXTINF:-1 tvg-id="HETV" group-title="卫视频道",河南卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225550/index.m3u8
+#EXTINF:-1 tvg-id="HLJTV" group-title="卫视频道",黑龙江卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225548/index.m3u8
+#EXTINF:-1 tvg-id="HBTV" group-title="卫视频道",湖北卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225554/index.m3u8
+#EXTINF:-1 tvg-id="HNTV" group-title="卫视频道",湖南卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225636/index.m3u8
+#EXTINF:-1 tvg-id="JLTV" group-title="卫视频道",吉林卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225543/index.m3u8
+#EXTINF:-1 tvg-id="JSTV" group-title="卫视频道",江苏卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225641/index.m3u8
+#EXTINF:-1 tvg-id="JXTV" group-title="卫视频道",江西卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225551/index.m3u8
+#EXTINF:-1 tvg-id="LNTV" group-title="卫视频道",辽宁卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225544/index.m3u8
+#EXTINF:-1 tvg-id="NMGTV" group-title="卫视频道",内蒙古卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225725/index.m3u8
+#EXTINF:-1 tvg-id="NXTV" group-title="卫视频道",宁夏卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225727/index.m3u8
+#EXTINF:-1 tvg-id="QHTV" group-title="卫视频道",青海卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225729/index.m3u8
+#EXTINF:-1 tvg-id="SDTV" group-title="卫视频道",山东卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225540/index.m3u8
+#EXTINF:-1 tvg-id="SXTV" group-title="卫视频道",山西卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225735/index.m3u8
+#EXTINF:-1 tvg-id="SZTV" group-title="卫视频道",深圳卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225541/index.m3u8
+#EXTINF:-1 tvg-id="SCTV" group-title="卫视频道",四川卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225553/index.m3u8
+#EXTINF:-1 tvg-id="TJTV" group-title="卫视频道",天津卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225545/index.m3u8
+#EXTINF:-1 tvg-id="BTTV" group-title="卫视频道",新疆兵团卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225731/index.m3u8
+#EXTINF:-1 tvg-id="YNTV" group-title="卫视频道",云南卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225552/index.m3u8
+#EXTINF:-1 tvg-id="ZJTV" group-title="卫视频道",浙江卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225637/index.m3u8
+#EXTINF:-1 tvg-id="CQTV" group-title="卫视频道",重庆卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225555/index.m3u8
+
+#EXTINF:-1 tvg-id="ShaanxiTV" tvg-logo="https://live.fanmingming.com/tv/ShaanxiTV.png" group-title="陕西频道",陕西卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225498/index.m3u8
+#EXTINF:-1 tvg-id="SXNonglin" group-title="陕西频道",农林卫视HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226335/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Dushi" group-title="陕西频道",陕西都市青春HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225830/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Shenghuo" group-title="陕西频道",陕西生活HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226331/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Xinwen" group-title="陕西频道",陕西新闻资讯HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225500/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Tiyu" group-title="陕西频道",陕西体育休闲HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226093/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Movie" group-title="陕西频道",陕西西部电影HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226332/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Qinqiang" group-title="陕西频道",陕西秦腔HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226334/index.m3u8
+#EXTINF:-1 group-title="陕西频道",陕西乐家购物HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225562/index.m3u8
+#EXTINF:-1 tvg-id="ShaanxiTV" group-title="陕西频道",陕西卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225542/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Dushi" group-title="陕西频道",陕西都市青春 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225529/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Qinqiang" group-title="陕西频道",陕西秦腔 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225533/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Shenghuo" group-title="陕西频道",陕西生活 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225531/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Tiyu" group-title="陕西频道",陕西体育休闲 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225535/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Movie" group-title="陕西频道",陕西西部电影 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225536/index.m3u8
+#EXTINF:-1 tvg-id="SXTV-Xinwen" group-title="陕西频道",陕西新闻资讯 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225639/index.m3u8
+#EXTINF:-1 group-title="陕西频道",农林卫视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225521/index.m3u8
+
+#EXTINF:-1 tvg-id="Xian-Xinwen" group-title="陕西各地",西安新闻综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225668/index.m3u8
+#EXTINF:-1 tvg-id="Xian-Dushi" group-title="陕西各地",西安都市HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226016/index.m3u8
+#EXTINF:-1 group-title="陕西各地",西安1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225811/index.m3u8
+#EXTINF:-1 group-title="陕西各地",西安教育 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226014/index.m3u8
+#EXTINF:-1 tvg-id="Xianyang-Zonghe" group-title="陕西各地",咸阳综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225659/index.m3u8
+#EXTINF:-1 tvg-id="Xianyang-Gonggong" group-title="陕西各地",咸阳公共HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226018/index.m3u8
+#EXTINF:-1 group-title="陕西各地",咸阳1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225815/index.m3u8
+#EXTINF:-1 tvg-id="Baoji-Zonghe" group-title="陕西各地",宝鸡综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225658/index.m3u8
+#EXTINF:-1 tvg-id="Baoji-Gonggong" group-title="陕西各地",宝鸡公共HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226017/index.m3u8
+#EXTINF:-1 tvg-id="Baoji-Gonggong" group-title="陕西各地",宝鸡公共HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226344/index.m3u8
+#EXTINF:-1 tvg-id="Baoji-Gonggong" group-title="陕西各地",宝鸡公共HD (源3)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226349/index.m3u8
+#EXTINF:-1 group-title="陕西各地",宝鸡综合 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225826/index.m3u8
+#EXTINF:-1 group-title="陕西各地",宝鸡综合 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226038/index.m3u8
+#EXTINF:-1 tvg-id="Weinan-Xinwen" group-title="陕西各地",渭南新闻综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225660/index.m3u8
+#EXTINF:-1 tvg-id="Weinan-Gonggong" group-title="陕西各地",渭南公共HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226019/index.m3u8
+#EXTINF:-1 group-title="陕西各地",渭南新闻综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225818/index.m3u8
+#EXTINF:-1 tvg-id="Yanan-Xinwen" group-title="陕西各地",延安新闻综合HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225662/index.m3u8
+#EXTINF:-1 tvg-id="Yanan-Xinwen" group-title="陕西各地",延安新闻综合HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225700/index.m3u8
+#EXTINF:-1 tvg-id="Yanan-Gonggong" group-title="陕西各地",延安公共HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225699/index.m3u8
+#EXTINF:-1 group-title="陕西各地",延安1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225828/index.m3u8
+#EXTINF:-1 group-title="陕西各地",延安2 320
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225829/index.m3u8
+#EXTINF:-1 tvg-id="Hanzhong-Zonghe" group-title="陕西各地",汉中综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226065/index.m3u8
+#EXTINF:-1 tvg-id="Hanzhong-Gonggong" group-title="陕西各地",汉中公共HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226021/index.m3u8
+#EXTINF:-1 group-title="陕西各地",汉中1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225810/index.m3u8
+#EXTINF:-1 tvg-id="Yulin-Zonghe" group-title="陕西各地",榆林综合HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225822/index.m3u8
+#EXTINF:-1 tvg-id="Yulin-Zonghe" group-title="陕西各地",榆林综合HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225823/index.m3u8
+#EXTINF:-1 tvg-id="Shangluo-Zonghe" group-title="陕西各地",商洛综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225666/index.m3u8
+#EXTINF:-1 tvg-id="Shangluo-Gonggong" group-title="陕西各地",商洛公共HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226026/index.m3u8
+#EXTINF:-1 group-title="陕西各地",商洛1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225824/index.m3u8
+#EXTINF:-1 group-title="陕西各地",铜川1 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225661/index.m3u8
+#EXTINF:-1 group-title="陕西各地",铜川1 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225820/index.m3u8
+#EXTINF:-1 group-title="陕西各地",铜川公共 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226020/index.m3u8
+#EXTINF:-1 group-title="陕西各地",安康综合 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225855/index.m3u8
+#EXTINF:-1 group-title="陕西各地",安康综合 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226053/index.m3u8
+#EXTINF:-1 group-title="陕西各地",安康民生 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226024/index.m3u8
+#EXTINF:-1 tvg-id="Yangling-Zonghe" group-title="陕西各地",杨凌综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225900/index.m3u8
+#EXTINF:-1 group-title="陕西各地",杨凌 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225697/index.m3u8
+#EXTINF:-1 group-title="陕西各地",杨凌 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225897/index.m3u8
+#EXTINF:-1 group-title="陕西各地",杨凌现代农业 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225698/index.m3u8
+#EXTINF:-1 group-title="陕西各地",旬阳新闻综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225844/index.m3u8
+#EXTINF:-1 group-title="陕西各地",旬阳新闻综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225878/index.m3u8
+#EXTINF:-1 group-title="陕西各地",旬阳民生文化 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225925/index.m3u8
+#EXTINF:-1 group-title="陕西各地",彬州新闻综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225982/index.m3u8
+#EXTINF:-1 group-title="陕西各地",城固HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225944/index.m3u8
+#EXTINF:-1 group-title="陕西各地",定边综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226013/index.m3u8
+#EXTINF:-1 group-title="陕西各地",扶风HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225935/index.m3u8
+#EXTINF:-1 group-title="陕西各地",府谷综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225891/index.m3u8
+#EXTINF:-1 group-title="陕西各地",高陵综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226338/index.m3u8
+#EXTINF:-1 group-title="陕西各地",鄠邑1HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225839/index.m3u8
+#EXTINF:-1 group-title="陕西各地",鄠邑2HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225851/index.m3u8
+#EXTINF:-1 group-title="陕西各地",泾阳综合HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225899/index.m3u8
+#EXTINF:-1 group-title="陕西各地",泾阳综合HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225917/index.m3u8
+#EXTINF:-1 group-title="陕西各地",岚皋HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225850/index.m3u8
+#EXTINF:-1 group-title="陕西各地",礼泉新闻HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225978/index.m3u8
+#EXTINF:-1 group-title="陕西各地",麟游HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225931/index.m3u8
+#EXTINF:-1 group-title="陕西各地",留坝HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225943/index.m3u8
+#EXTINF:-1 group-title="陕西各地",勉县综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225880/index.m3u8
+#EXTINF:-1 group-title="陕西各地",宁陕综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225848/index.m3u8
+#EXTINF:-1 group-title="陕西各地",神木1HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225694/index.m3u8
+#EXTINF:-1 group-title="陕西各地",神木1HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225893/index.m3u8
+#EXTINF:-1 group-title="陕西各地",神木2HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225991/index.m3u8
+#EXTINF:-1 group-title="陕西各地",石泉综合HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225879/index.m3u8
+#EXTINF:-1 group-title="陕西各地",石泉综合HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226005/index.m3u8
+#EXTINF:-1 group-title="陕西各地",吴堡综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226010/index.m3u8
+#EXTINF:-1 group-title="陕西各地",西乡融媒HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225862/index.m3u8
+#EXTINF:-1 group-title="陕西各地",兴平融媒HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225975/index.m3u8
+#EXTINF:-1 group-title="陕西各地",旬邑综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225985/index.m3u8
+#EXTINF:-1 group-title="陕西各地",永寿1HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225980/index.m3u8
+#EXTINF:-1 group-title="陕西各地",榆阳1HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225852/index.m3u8
+#EXTINF:-1 group-title="陕西各地",榆阳2HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225990/index.m3u8
+#EXTINF:-1 group-title="陕西各地",长武综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225984/index.m3u8
+#EXTINF:-1 group-title="陕西各地",镇坪综合HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225842/index.m3u8
+#EXTINF:-1 group-title="陕西各地",镇坪综合HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226312/index.m3u8
+#EXTINF:-1 group-title="陕西各地",镇坪综合HD (源3)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226343/index.m3u8
+#EXTINF:-1 group-title="陕西各地",子长综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225887/index.m3u8
+#EXTINF:-1 group-title="陕西各地",子州综合HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226340/index.m3u8
+#EXTINF:-1 group-title="陕西各地",子州综合HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226341/index.m3u8
+#EXTINF:-1 group-title="陕西各地",紫阳综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225845/index.m3u8
+#EXTINF:-1 group-title="陕西各地",宝塔综合HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225885/index.m3u8
+#EXTINF:-1 group-title="陕西各地",安塞 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225902/index.m3u8
+#EXTINF:-1 group-title="陕西各地",白河 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225847/index.m3u8
+#EXTINF:-1 group-title="陕西各地",白河 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225921/index.m3u8
+#EXTINF:-1 group-title="陕西各地",白水1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225914/index.m3u8
+#EXTINF:-1 group-title="陕西各地",白水2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225964/index.m3u8
+#EXTINF:-1 group-title="陕西各地",陈仓 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225869/index.m3u8
+#EXTINF:-1 group-title="陕西各地",澄城公共 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225962/index.m3u8
+#EXTINF:-1 group-title="陕西各地",澄城新闻 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225961/index.m3u8
+#EXTINF:-1 group-title="陕西各地",澄城新闻 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226061/index.m3u8
+#EXTINF:-1 group-title="陕西各地",大荔新闻综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225912/index.m3u8
+#EXTINF:-1 group-title="陕西各地",大荔影视 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225960/index.m3u8
+#EXTINF:-1 group-title="陕西各地",丹凤 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225952/index.m3u8
+#EXTINF:-1 group-title="陕西各地",定边1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225873/index.m3u8
+#EXTINF:-1 group-title="陕西各地",定边2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225993/index.m3u8
+#EXTINF:-1 group-title="陕西各地",凤县 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225868/index.m3u8
+#EXTINF:-1 group-title="陕西各地",佛坪 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225947/index.m3u8
+#EXTINF:-1 group-title="陕西各地",府谷2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225992/index.m3u8
+#EXTINF:-1 group-title="陕西各地",富平1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225905/index.m3u8
+#EXTINF:-1 group-title="陕西各地",富县综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225695/index.m3u8
+#EXTINF:-1 group-title="陕西各地",甘泉 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225904/index.m3u8
+#EXTINF:-1 group-title="陕西各地",高陵 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225836/index.m3u8
+#EXTINF:-1 group-title="陕西各地",高陵 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225920/index.m3u8
+#EXTINF:-1 group-title="陕西各地",韩城生活 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225965/index.m3u8
+#EXTINF:-1 group-title="陕西各地",韩城综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225874/index.m3u8
+#EXTINF:-1 group-title="陕西各地",汉阴 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225849/index.m3u8
+#EXTINF:-1 group-title="陕西各地",汉阴 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225922/index.m3u8
+#EXTINF:-1 group-title="陕西各地",横山1 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225894/index.m3u8
+#EXTINF:-1 group-title="陕西各地",横山1 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226000/index.m3u8
+#EXTINF:-1 group-title="陕西各地",横山2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226001/index.m3u8
+#EXTINF:-1 group-title="陕西各地",鄠邑1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225919/index.m3u8
+#EXTINF:-1 group-title="陕西各地",鄠邑2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225969/index.m3u8
+#EXTINF:-1 group-title="陕西各地",华阴1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225856/index.m3u8
+#EXTINF:-1 group-title="陕西各地",华阴2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225857/index.m3u8
+#EXTINF:-1 group-title="陕西各地",华州1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225955/index.m3u8
+#EXTINF:-1 group-title="陕西各地",华州2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225956/index.m3u8
+#EXTINF:-1 group-title="陕西各地",黄陵 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225886/index.m3u8
+#EXTINF:-1 group-title="陕西各地",佳县1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225890/index.m3u8
+#EXTINF:-1 group-title="陕西各地",泾阳2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225988/index.m3u8
+#EXTINF:-1 group-title="陕西各地",靖边1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225892/index.m3u8
+#EXTINF:-1 group-title="陕西各地",靖边二套
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225994/index.m3u8
+#EXTINF:-1 group-title="陕西各地",岚皋 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225861/index.m3u8
+#EXTINF:-1 group-title="陕西各地",蓝田1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225864/index.m3u8
+#EXTINF:-1 group-title="陕西各地",礼泉生活 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225979/index.m3u8
+#EXTINF:-1 group-title="陕西各地",临潼综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225966/index.m3u8
+#EXTINF:-1 group-title="陕西各地",陇县综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225938/index.m3u8
+#EXTINF:-1 group-title="陕西各地",洛川 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225908/index.m3u8
+#EXTINF:-1 group-title="陕西各地",洛南 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225949/index.m3u8
+#EXTINF:-1 group-title="陕西各地",略阳 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225870/index.m3u8
+#EXTINF:-1 group-title="陕西各地",眉县经济生活 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225934/index.m3u8
+#EXTINF:-1 group-title="陕西各地",眉县新闻综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225933/index.m3u8
+#EXTINF:-1 group-title="陕西各地",米脂 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225895/index.m3u8
+#EXTINF:-1 group-title="陕西各地",勉县经济 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225946/index.m3u8
+#EXTINF:-1 group-title="陕西各地",南郑1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225882/index.m3u8
+#EXTINF:-1 group-title="陕西各地",宁强1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225881/index.m3u8
+#EXTINF:-1 group-title="陕西各地",宁强2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225945/index.m3u8
+#EXTINF:-1 group-title="陕西各地",平利 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225846/index.m3u8
+#EXTINF:-1 group-title="陕西各地",平利 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225924/index.m3u8
+#EXTINF:-1 group-title="陕西各地",蒲城1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225913/index.m3u8
+#EXTINF:-1 group-title="陕西各地",蒲城2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225963/index.m3u8
+#EXTINF:-1 group-title="陕西各地",岐山 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225911/index.m3u8
+#EXTINF:-1 group-title="陕西各地",乾县 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225977/index.m3u8
+#EXTINF:-1 group-title="陕西各地",三原1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225973/index.m3u8
+#EXTINF:-1 group-title="陕西各地",三原2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225974/index.m3u8
+#EXTINF:-1 group-title="陕西各地",山阳新闻综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225950/index.m3u8
+#EXTINF:-1 group-title="陕西各地",商南1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225953/index.m3u8
+#EXTINF:-1 group-title="陕西各地",绥德 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225995/index.m3u8
+#EXTINF:-1 group-title="陕西各地",太白 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225918/index.m3u8
+#EXTINF:-1 group-title="陕西各地",潼关新闻综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225915/index.m3u8
+#EXTINF:-1 group-title="陕西各地",吴堡 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225998/index.m3u8
+#EXTINF:-1 group-title="陕西各地",吴起 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225910/index.m3u8
+#EXTINF:-1 group-title="陕西各地",武功1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225898/index.m3u8
+#EXTINF:-1 group-title="陕西各地",武功2 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225986/index.m3u8
+#EXTINF:-1 group-title="陕西各地",西乡融媒 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225863/index.m3u8
+#EXTINF:-1 group-title="陕西各地",延长 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225907/index.m3u8
+#EXTINF:-1 group-title="陕西各地",阎良 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225866/index.m3u8
+#EXTINF:-1 group-title="陕西各地",洋县 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225871/index.m3u8
+#EXTINF:-1 group-title="陕西各地",耀州 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225884/index.m3u8
+#EXTINF:-1 group-title="陕西各地",宜川 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225909/index.m3u8
+#EXTINF:-1 group-title="陕西各地",柞水 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225877/index.m3u8
+#EXTINF:-1 group-title="陕西各地",长安1 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225841/index.m3u8
+#EXTINF:-1 group-title="陕西各地",长安1 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225896/index.m3u8
+#EXTINF:-1 group-title="陕西各地",镇安 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225876/index.m3u8
+#EXTINF:-1 group-title="陕西各地",镇安 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225954/index.m3u8
+#EXTINF:-1 group-title="陕西各地",镇巴 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225883/index.m3u8
+#EXTINF:-1 group-title="陕西各地",周至1 576 (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225837/index.m3u8
+#EXTINF:-1 group-title="陕西各地",周至1 576 (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225867/index.m3u8
+#EXTINF:-1 group-title="陕西各地",子州 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225997/index.m3u8
+#EXTINF:-1 group-title="陕西各地",紫阳综合 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225928/index.m3u8
+
+#EXTINF:-1 tvg-id="CETV1" tvg-logo="https://live.fanmingming.com/tv/CETV1.png" group-title="其他频道",CETV1HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225516/index.m3u8
+#EXTINF:-1 tvg-id="CETV4" group-title="其他频道",CETV4HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226028/index.m3u8
+#EXTINF:-1 tvg-id="CHC-Movie" tvg-logo="https://live.fanmingming.com/tv/CHC-Movie.png" group-title="其他频道",CHC家庭影院HD (源1)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226315/index.m3u8
+#EXTINF:-1 tvg-id="CHC-Movie" tvg-logo="https://live.fanmingming.com/tv/CHC-Movie.png" group-title="其他频道",CHC家庭影院HD (源2)
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226370/index.m3u8
+#EXTINF:-1 tvg-id="CHC-Action" tvg-logo="https://live.fanmingming.com/tv/CHC-Action.png" group-title="其他频道",CHC动作电影HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226373/index.m3u8
+#EXTINF:-1 group-title="其他频道",CHC影迷电影HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226348/index.m3u8
+#EXTINF:-1 tvg-id="BJKJ" tvg-logo="https://live.fanmingming.com/tv/BJKJ.png" group-title="其他频道",北京纪实科教HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226011/index.m3u8
+#EXTINF:-1 group-title="其他频道",重温经典HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225563/index.m3u8
+#EXTINF:-1 group-title="其他频道",茶频道HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226367/index.m3u8
+#EXTINF:-1 group-title="其他频道",快乐垂钓HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226368/index.m3u8
+#EXTINF:-1 group-title="其他频道",动漫秀场HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226371/index.m3u8
+#EXTINF:-1 group-title="其他频道",都市剧场HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226351/index.m3u8
+#EXTINF:-1 group-title="其他频道",法治天地HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226379/index.m3u8
+#EXTINF:-1 group-title="其他频道",金色学堂HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226376/index.m3u8
+#EXTINF:-1 group-title="其他频道",乐游HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226354/index.m3u8
+#EXTINF:-1 group-title="其他频道",生活时尚HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226357/index.m3u8
+#EXTINF:-1 group-title="其他频道",文物宝库HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226382/index.m3u8
+#EXTINF:-1 group-title="其他频道",游戏风云HD
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226374/index.m3u8
+#EXTINF:-1 group-title="其他频道",环球奇观 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226029/index.m3u8
+#EXTINF:-1 group-title="其他频道",四海钓鱼 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226025/index.m3u8
+#EXTINF:-1 group-title="其他频道",优优宝贝 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226023/index.m3u8
+#EXTINF:-1 group-title="其他频道",中国教育1 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221225709/index.m3u8
+#EXTINF:-1 group-title="其他频道",中华特产 576
+http://203.205.137.190/zycfcdn.gdwlcloud.com/PLTV/88888888/224/3221226022/index.m3u8
